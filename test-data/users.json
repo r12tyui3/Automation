@@ -1,0 +1,28 @@
+{
+    "validUser": {
+        "username": "tomsmith",
+        "password": "SuperSecretPassword!"
+    },
+    "invalidUser": {
+        "username": "invaliduser",
+        "password": "wrongpassword"
+    },
+    "emptyCredentials": {
+        "username": "",
+        "password": ""
+    },
+    "apiUsers": [
+        {
+            "name": "Test User",
+            "email": "test@automation.dev",
+            "username": "testuser01",
+            "role": "user"
+        },
+        {
+            "name": "Admin User",
+            "email": "admin@automation.dev",
+            "username": "adminuser01",
+            "role": "admin"
+        }
+    ]
+}
